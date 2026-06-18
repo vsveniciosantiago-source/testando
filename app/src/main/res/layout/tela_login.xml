@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/tela_login"
+    android:textAlignment="viewStart">
+
+    <!-- BLOCO DO LOGIN CENTRALIZADO VERTICALMENTE E ALINHADO À ESQUERDA -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bloco_login"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="55dp"
+        android:padding="24dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <!-- TÍTULO -->
+        <TextView
+            android:id="@+id/textView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/montserrat_bold"
+            android:text="LOGIN"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- SUBTÍTULO -->
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-4dp"
+            android:fontFamily="@font/montserrat_regular"
+            android:text="Digite sua senha para logar"
+            android:textColor="#4DDF2C"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView" />
+
+        <!-- LABEL USUÁRIO -->
+        <TextView
+            android:id="@+id/textView4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:fontFamily="@font/montserrat_regular"
+            android:text="Usuário"
+            android:textColor="#F0F0F0"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView3" />
+
+        <!-- CAMPO USUÁRIO -->
+        <EditText
+            android:id="@+id/caixa_usuario"
+            android:layout_width="180dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="1dp"
+            android:background="@drawable/caixa_personalizada"
+            android:inputType="text"
+            android:paddingStart="5sp"
+            android:paddingTop="2sp"
+            android:textColor="#FDFDFD"
+            android:textSize="11sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView4" />
+
+        <!-- LABEL SENHA -->
+        <TextView
+            android:id="@+id/textView5"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/montserrat_regular"
+            android:text="Senha"
+            android:textColor="#F0F0F0"
+            android:textSize="14sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/caixa_usuario" />
+
+        <!-- CAMPO SENHA -->
+        <EditText
+            android:id="@+id/caixa_senha"
+            android:layout_width="180dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="1dp"
+            android:background="@drawable/caixa_personalizada"
+            android:inputType="textPassword"
+            android:paddingStart="5sp"
+            android:paddingTop="2sp"
+            android:textColor="#FDFDFD"
+            android:textSize="11sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView5" />
+
+        <!-- ESQUECI A SENHA -->
+
+        <!-- BOTÃO LOGAR -->
+
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:fontFamily="@font/montserrat_regular"
+            android:text="Esqueci minha senha"
+            android:textColor="#4DDF2C"
+            android:textSize="12sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/caixa_senha" />
+
+        <Button
+            android:id="@+id/botao_logar"
+            android:layout_width="180dp"
+            android:layout_height="30dp"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/button_background"
+            android:fontFamily="@font/montserrat_bold"
+            android:text="LOGAR"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView16" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

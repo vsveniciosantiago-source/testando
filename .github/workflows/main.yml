@@ -1,0 +1,40 @@
+name: Compilar APK SA-MP - ULTRA ROBUSTO
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout do Código
+      uses: actions/checkout@v4
+
+    - name: Configurar Java 17
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'temurin'
+        java-version: '17'
+
+    - name: Aceitar Licenças do Android
+      run: yes | sdkmanager --licenses
+
+    - name: Instalar NDK r19c
+      run: |
+        sdkmanager --install "ndk;19.2.5345600"
+        echo "ANDROID_NDK_HOME=${ANDROID_SDK_ROOT}/ndk/19.2.5345600" >> $GITHUB_ENV
+
+    - name: Dar permissão ao Gradle
+      run: chmod +x ./gradlew
+
+    - name: Limpar Projeto e Compilar
+      run: ./gradlew clean assembleRelease --stacktrace
+
+    - name: Upload do APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: SA-MP-APK-Final
+        path: app/build/outputs/apk/release/*.apk

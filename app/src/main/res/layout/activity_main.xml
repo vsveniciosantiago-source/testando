@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:background="@drawable/ic_laucherfd"
+    android:keepScreenOn="true">
+
+    <com.sampmobile.game.launcher.util.ViewPagerWithoutSwipe
+        android:id="@+id/fragment_place"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="81dp"
+        android:layout_height="63dp"
+        android:background="@android:color/transparent"
+        app:tabBackground="@android:color/transparent"
+        app:tabGravity="fill"
+        app:tabIndicatorColor="@android:color/transparent"
+        app:tabIndicatorHeight="0dp"
+        app:tabMode="fixed"
+        app:tabRippleColor="@null"
+        app:tabSelectedTextColor="@android:color/transparent"
+        app:tabTextColor="#AAA9A9"
+        tools:layout_editor_absoluteX="718dp"
+        tools:layout_editor_absoluteY="158dp" />
+
+    <!-- Botão de Configurações -->
+    <ImageButton
+        android:id="@+id/btn_configuracoes"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/canv2"
+        tools:layout_editor_absoluteY="10dp" />
+
+    <!-- Botão de Notificações -->
+    <ImageButton
+        android:id="@+id/btn_notificacoes"
+        android:layout_width="50dp"
+        android:layout_height="51dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_bell"
+        app:layout_constraintBottom_toBottomOf="@+id/btn_configuracoes"
+        app:layout_constraintStart_toEndOf="@+id/btn_configuracoes"
+        tools:src="@drawable/canv1" />
+
+    <!-- Botão Instagram -->
+    <ImageButton
+        android:id="@+id/btn_instagram"
+        android:layout_width="50dp"
+        android:layout_height="49dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/canv4"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_configuracoes" />
+
+    <!-- Botão Discord -->
+    <ImageButton
+        android:id="@+id/btn_discord"
+        android:layout_width="50dp"
+        android:layout_height="49dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/canv3"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btn_instagram" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

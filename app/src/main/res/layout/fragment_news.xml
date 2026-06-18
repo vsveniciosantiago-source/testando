@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="invisible">
+
+    <ImageView
+        android:id="@+id/imageView1"
+        android:layout_width="229dp"
+        android:layout_height="12dp"
+        app:srcCompat="@drawable/logo"
+        tools:layout_editor_absoluteX="418dp"
+        tools:layout_editor_absoluteY="-24dp" />
+
+    <TextView
+        android:id="@+id/textView15"
+        android:layout_width="136dp"
+        android:layout_height="1dp"
+        android:fontFamily="@font/montserrat_bold"
+        android:text="Notícias do projeto"
+        android:textColor="#FFFFFF"
+        android:textSize="@dimen/_18sdp"
+        tools:layout_editor_absoluteX="260dp"
+        tools:layout_editor_absoluteY="-12dp" />
+
+    <TextView
+        android:id="@+id/textView120"
+        android:layout_width="374dp"
+        android:layout_height="4dp"
+        android:fontFamily="@font/montserrat_medium"
+        android:gravity="center"
+        android:text="Mantenha-se atualizado com os últimos eventos do nosso projeto"
+        android:textColor="#80FFFFFF"
+        android:textSize="@dimen/_11sdp"
+        tools:layout_editor_absoluteX="-30dp"
+        tools:layout_editor_absoluteY="-10dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recycler_news"
+        android:layout_width="9dp"
+        android:layout_height="367dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="882dp"
+        tools:layout_editor_absoluteY="417dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
